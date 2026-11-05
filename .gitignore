@@ -12,18 +12,26 @@ lab/**/*.pdf
 lab/*.pdf
 
 # Main page
-COS30082_Unit_Outline_Sep2026.pdf
-
+COS30082 Unit Outline_Sep2026.pdf
 
 # ===============================
 # Datasets & Tabular files
 # ===============================
 *.csv
+**/*.csv
 *.tsv
 *.xlsx
 *.xls
 *.parquet
-
+data/
+datasets/
+train/
+test/
+lab3/auto_mpg_data/
+**/auto_mpg_data/
+**/seg_train/
+**/seg_test/
+**/seg_pred/
 
 # ===============================
 # Images & Datasets for training
@@ -40,17 +48,6 @@ COS30082_Unit_Outline_Sep2026.pdf
 *.PNG
 *.JPG
 *.JPEG
-
-# Datasets
-data/
-datasets/
-train/
-test/
-
-# Ignore dataset folders inside labs
-**/seg_train/
-**/seg_test/
-**/seg_pred/
 
 # Ignore Jupyter notebook checkpoints
 **/.ipynb_checkpoints/
