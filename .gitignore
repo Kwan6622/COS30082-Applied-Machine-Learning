@@ -41,8 +41,11 @@ COS30082_Unit_Outline_Sep2026.pdf
 *.JPG
 *.JPEG
 
+# Datasets
 data/
 datasets/
+train/
+test/
 
 # Ignore dataset folders inside labs
 **/seg_train/
