@@ -8,17 +8,17 @@ The unit focuses on the practical application of machine learning to real-world 
 
 ## Course Overview
 
-| Item | Details |
-| --- | --- |
-| **Unit code** | COS30082 |
-| **Unit name** | Applied Machine Learning |
-| **University** | Swinburne University of Technology |
-| **Campus** | Swinburne Vietnam |
-| **Credit points** | 12.5 |
-| **Duration** | One semester |
-| **Delivery mode** | Face to face |
-| **Portfolio** | 60% |
-| **Group project** | 40% |
+| Item                    | Details                            |
+| ----------------------- | ---------------------------------- |
+| **Unit code**     | COS30082                           |
+| **Unit name**     | Applied Machine Learning           |
+| **University**    | Swinburne University of Technology |
+| **Campus**        | Swinburne Vietnam                  |
+| **Credit points** | 12.5                               |
+| **Duration**      | One semester                       |
+| **Delivery mode** | Face to face                       |
+| **Portfolio**     | 60%                                |
+| **Group project** | 40%                                |
 
 ## Learning Outcomes
 
@@ -32,20 +32,20 @@ By completing this unit, students are expected to be able to:
 
 ## Course Roadmap
 
-| Week | Topic | Area |
-| --- | --- | --- |
-| 01 | Introduction to Machine Learning | ML Fundamentals |
-| 02 | Overview of Machine Learning Algorithms | Classical ML |
-| 03 | Artificial Neural Networks & Deep Neural Networks | Deep Learning |
-| 04 | Convolutional Neural Networks | Computer Vision |
-| 05 | Transfer Learning | Deep Learning |
-| 06 | Object Detection | Computer Vision |
-| 07 | Facial Recognition | Computer Vision |
-| 08 | Generative Deep Learning | Generative AI |
-| 09 | Natural Language Processing | NLP |
-| 10 | Large Language Models | LLM |
-| 11 | Multimodal AI Systems & Applications | Multimodal AI |
-| 12 | Project Interview | Project |
+| Week | Topic                                             | Area            |
+| ---- | ------------------------------------------------- | --------------- |
+| 01   | Introduction to Machine Learning                  | ML Fundamentals |
+| 02   | Overview of Machine Learning Algorithms           | Classical ML    |
+| 03   | Artificial Neural Networks & Deep Neural Networks | Deep Learning   |
+| 04   | Convolutional Neural Networks                     | Computer Vision |
+| 05   | Transfer Learning                                 | Deep Learning   |
+| 06   | Object Detection                                  | Computer Vision |
+| 07   | Facial Recognition                                | Computer Vision |
+| 08   | Generative Deep Learning                          | Generative AI   |
+| 09   | Natural Language Processing                       | NLP             |
+| 10   | Large Language Models                             | LLM             |
+| 11   | Multimodal AI Systems & Applications              | Multimodal AI   |
+| 12   | Project Interview                                 | Project         |
 
 The unit progresses from traditional machine learning concepts into neural networks, computer vision, generative AI, NLP, large language models, and multimodal AI systems.
 
@@ -76,20 +76,6 @@ Individual lab folders may include:
 - Visualisations
 - Experiment results
 - Supporting documentation
-
-### `week_1/` — `week_12/`
-
-Contains weekly coursework and material associated with each teaching topic.
-
-Weekly folders may include:
-
-- Lecture exercises
-- Practice notebooks
-- Example implementations
-- Machine learning experiments
-- Model training
-- Model evaluation
-- Additional exercises
 
 ## Weekly Content
 
@@ -254,31 +240,31 @@ The final week focuses on presenting and discussing the completed machine learni
 
 The unit covers a broad range of applied machine learning topics:
 
-| Area | Topics |
-| --- | --- |
-| **Machine Learning** | ML life cycle, regression, classification, supervised learning |
-| **Data Engineering** | Data preparation, pre-processing, feature engineering |
-| **Deep Learning** | ANN, DNN, CNN |
-| **Computer Vision** | Image classification, object detection, facial recognition |
-| **Transfer Learning** | Pre-trained models, feature extraction, fine-tuning |
-| **Generative AI** | Generative deep learning, GANs |
-| **Natural Language Processing** | Text processing, embeddings, NLP models |
-| **Large Language Models** | Transformers, prompting, LLM applications |
-| **Multimodal AI** | Vision-language models, multimodal systems |
-| **ML Engineering** | Evaluation, optimisation, deployment, maintenance |
+| Area                                  | Topics                                                         |
+| ------------------------------------- | -------------------------------------------------------------- |
+| **Machine Learning**            | ML life cycle, regression, classification, supervised learning |
+| **Data Engineering**            | Data preparation, pre-processing, feature engineering          |
+| **Deep Learning**               | ANN, DNN, CNN                                                  |
+| **Computer Vision**             | Image classification, object detection, facial recognition     |
+| **Transfer Learning**           | Pre-trained models, feature extraction, fine-tuning            |
+| **Generative AI**               | Generative deep learning, GANs                                 |
+| **Natural Language Processing** | Text processing, embeddings, NLP models                        |
+| **Large Language Models**       | Transformers, prompting, LLM applications                      |
+| **Multimodal AI**               | Vision-language models, multimodal systems                     |
+| **ML Engineering**              | Evaluation, optimisation, deployment, maintenance              |
 
 ## Technology Stack
 
 The exact tools used may vary between weekly activities and labs.
 
-| Category | Technologies |
-| --- | --- |
-| **Programming** | Python, Jupyter Notebook |
-| **Data processing** | NumPy, Pandas |
-| **Visualisation** | Matplotlib |
-| **Machine learning** | Scikit-learn |
-| **Deep learning** | TensorFlow, PyTorch |
-| **Computer vision** | OpenCV |
+| Category                   | Technologies             |
+| -------------------------- | ------------------------ |
+| **Programming**      | Python, Jupyter Notebook |
+| **Data processing**  | NumPy, Pandas            |
+| **Visualisation**    | Matplotlib               |
+| **Machine learning** | Scikit-learn             |
+| **Deep learning**    | TensorFlow, PyTorch      |
+| **Computer vision**  | OpenCV                   |
 
 Additional libraries and frameworks may be introduced depending on individual laboratory and assessment requirements.
 
@@ -296,11 +282,11 @@ A group machine learning project requiring the application of techniques develop
 
 ## Timeline
 
-| Stage | Time |
-| --- | --- |
+| Stage                         | Time                |
+| ----------------------------- | ------------------- |
 | **Project development** | Throughout semester |
-| **Project submission** | End of Week 11 |
-| **Project interview** | Week 12 |
+| **Project submission**  | End of Week 11      |
+| **Project interview**   | Week 12             |
 
 ## Repository Goals
 
