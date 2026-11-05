@@ -57,9 +57,6 @@ COS30082-Applied-Machine-Learning/
 │   ├── lab1/
 │   ├── ...
 │   └── lab12/
-├── week_1/
-├── ...
-├── week_12/
 └── README.md
 ```
 
@@ -73,7 +70,6 @@ Individual lab folders may include:
 
 - Jupyter notebooks
 - Python scripts
-- Datasets
 - Data preprocessing
 - Model training
 - Model evaluation
@@ -89,9 +85,7 @@ Weekly folders may include:
 
 - Lecture exercises
 - Practice notebooks
-- Notes
 - Example implementations
-- Dataset exploration
 - Machine learning experiments
 - Model training
 - Model evaluation
