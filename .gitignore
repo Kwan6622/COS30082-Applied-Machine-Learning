@@ -1,0 +1,53 @@
+# ===============================
+# Course materials & PDFs
+# ===============================
+# Bỏ qua toàn bộ PDF trong lectures
+lectures/
+
+# Project details
+final_project/Facial Recognition with Emotion and Liveness.pdf
+
+# Bỏ qua toàn bộ PDF trong lab
+lab/**/*.pdf
+lab/*.pdf
+
+# Main page
+COS30082_Unit_Outline_Sep2026.pdf
+
+
+# ===============================
+# Datasets & Tabular files
+# ===============================
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+
+
+# ===============================
+# Images & Datasets for training
+# ===============================
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.tiff
+*.svg
+
+# Bỏ qua cả chữ hoa (nếu dùng hệ điều hành phân biệt hoa thường)
+*.PNG
+*.JPG
+*.JPEG
+
+data/
+datasets/
+
+# Ignore dataset folders inside labs
+**/seg_train/
+**/seg_test/
+**/seg_pred/
+
+# Ignore Jupyter notebook checkpoints
+**/.ipynb_checkpoints/
