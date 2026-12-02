@@ -1,0 +1,52 @@
+# final_project/.gitignore
+# Keeps the repo to: src/, README.md, requirements.txt, models/face_config.json,
+# results/ (metrics JSON, figures, summary.md) and logs/ (training logs).
+
+# ---------- Python environment / caches ----------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- Datasets, image caches, gallery & attendance log (12 GB; face photos = personal data) ----------
+data/
+
+# ---------- Model weights (~45 MB each): share via OneDrive/Drive instead ----------
+models/*.pt
+models/*.pth
+models/*.onnx
+!models/face_config.json
+
+# ---------- Large / regenerable result arrays (evaluate.py recreates figures from them) ----------
+results/*.npz
+results/*.npy
+
+# ---------- Course material & assessment documents (not to be shared online) ----------
+Facial Recognition with Emotion and Liveness.pdf
+COS30082_*_Report_*.docx
+COS30082_*_Report_*.pdf
+Self and peer evaluation assessment*.docx
+PRESENTATION_PREP.md
+
+# ---------- Demo videos / archives ----------
+*.mp4
+*.mov
+*.zip
+*.7z
+*.rar
+
+# ---------- OS / editor clutter ----------
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# ---------- Re-include files that the repo-root .gitignore excludes globally ----------
+# (root ignores *.png and *.log; the figures and training logs are small and useful here)
+!results/*.png
+!logs/
+!logs/*.log

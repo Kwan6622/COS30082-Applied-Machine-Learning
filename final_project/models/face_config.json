@@ -1,0 +1,10 @@
+{
+  "best_model": "face_ce",
+  "auc_cosine": 0.9458904169688273,
+  "threshold": 0.39329493045806885,
+  "threshold_youden": 0.19824959337711334,
+  "tpr_at_youden": 0.879026651216686,
+  "fpr_at_youden": 0.11469933184855234,
+  "threshold_fpr1": 0.39329493045806885,
+  "tpr_at_fpr1": 0.5358053302433372
+}

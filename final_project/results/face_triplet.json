@@ -1,0 +1,144 @@
+{
+  "loss": "triplet",
+  "args": {
+    "loss": "triplet",
+    "epochs": 12,
+    "bs": 256,
+    "lr": 0.1,
+    "wd": 0.0005,
+    "emb": 256,
+    "margin": 0.3,
+    "P": 64,
+    "K": 4,
+    "max_classes": 0
+  },
+  "best_epoch": 12,
+  "auc": {
+    "cosine": 0.8865484003334306,
+    "euclidean": 0.8859827297431914,
+    "euclidean_l2norm": 0.8860081757581545
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.4657048691530407,
+      "time_s": 206.08351969718933,
+      "lr": 0.04960179205951793,
+      "auc_cosine": 0.8458299246168259,
+      "auc_euclidean": 0.8376645151966389,
+      "auc_euclidean_l2norm": 0.8458299504241434,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 2,
+      "loss": 0.434152932318672,
+      "time_s": 266.54302525520325,
+      "lr": 0.047532080339062956,
+      "auc_cosine": 0.8662482354246724,
+      "auc_euclidean": 0.8710440608330086,
+      "auc_euclidean_l2norm": 0.8662482354246722,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 3,
+      "loss": 0.40732325493166294,
+      "time_s": 267.1171774864197,
+      "lr": 0.04383751583934243,
+      "auc_cosine": 0.8609762908174985,
+      "auc_euclidean": 0.8466395001638763,
+      "auc_euclidean_l2norm": 0.8609764456614027,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 4,
+      "loss": 0.30855447759859334,
+      "time_s": 262.8188261985779,
+      "lr": 0.03878452417686454,
+      "auc_cosine": 0.826003633670291,
+      "auc_euclidean": 0.8228982133594159,
+      "auc_euclidean_l2norm": 0.8231366213576199,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 5,
+      "loss": 0.30047372294386815,
+      "time_s": 266.5994234085083,
+      "lr": 0.03273749103740854,
+      "auc_cosine": 0.8299438174700056,
+      "auc_euclidean": 0.8319591108863007,
+      "auc_euclidean_l2norm": 0.8326169652143168,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 6,
+      "loss": 0.3005060230458248,
+      "time_s": 266.3973693847656,
+      "lr": 0.026132485281687753,
+      "auc_cosine": 0.8671852475050776,
+      "auc_euclidean": 0.8655302758544157,
+      "auc_euclidean_l2norm": 0.8657047591274031,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 7,
+      "loss": 0.30048160070445623,
+      "time_s": 267.1777923107147,
+      "lr": 0.019445812772176913,
+      "auc_cosine": 0.8608572674696184,
+      "auc_euclidean": 0.8599030161011854,
+      "auc_euclidean_l2norm": 0.8599957159853104,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 8,
+      "loss": 0.3004452394845508,
+      "time_s": 265.0879864692688,
+      "lr": 0.013159668594621466,
+      "auc_cosine": 0.8650919385682616,
+      "auc_euclidean": 0.8622548111291475,
+      "auc_euclidean_l2norm": 0.8625019936152697,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 9,
+      "loss": 0.3003992282686452,
+      "time_s": 262.6131184101105,
+      "lr": 0.007727364590807137,
+      "auc_cosine": 0.8448284200502211,
+      "auc_euclidean": 0.8498926415595878,
+      "auc_euclidean_l2norm": 0.8502577634862589,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 10,
+      "loss": 0.3003548530919395,
+      "time_s": 263.6917657852173,
+      "lr": 0.003540639744688762,
+      "auc_cosine": 0.8642758337699071,
+      "auc_euclidean": 0.8646641822822443,
+      "auc_euclidean_l2norm": 0.8647148936609487,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 11,
+      "loss": 0.3003197990829178,
+      "time_s": 262.95579385757446,
+      "lr": 0.0009014107634618907,
+      "auc_cosine": 0.8718247321845636,
+      "auc_euclidean": 0.8788225411433157,
+      "auc_euclidean_l2norm": 0.878902930937038,
+      "active_triplets": 1.0
+    },
+    {
+      "epoch": 12,
+      "loss": 0.3002749163241277,
+      "time_s": 262.536828994751,
+      "lr": 0.0,
+      "auc_cosine": 0.8865484003334306,
+      "auc_euclidean": 0.8859827297431914,
+      "auc_euclidean_l2norm": 0.8860081757581545,
+      "active_triplets": 1.0
+    }
+  ],
+  "train_minutes": 52.15595381259918
+}

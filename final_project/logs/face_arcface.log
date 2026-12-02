@@ -1,0 +1,113 @@
+{'torch': '2.11.0+cu128', 'cuda': True, 'gpu': 'NVIDIA GeForce RTX 5060 Laptop GPU', 'cpus': 20} {'loss': 'arcface', 'epochs': 12, 'bs': 256, 'lr': 0.1, 'wd': 0.0005, 'emb': 256, 'margin': 0.3, 'P': 64, 'K': 4, 'max_classes': 0}
+train (380638, 64, 64, 3) ids=4000 val (8000, 64, 64, 3) test (8000, 64, 64, 3) pairs=8805 (load 7s)
+E:\_main\study\university\Year 3\COS30082 - Applied ML\final_project\src\train_face.py:158: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  Xtr_t = torch.from_numpy(Xtr)  # shares memory with the numpy array (no 4.7 GB copy)
+  ep1 step 0/1486 loss 22.8189
+  ep1 step 200/1486 loss 20.4536
+  ep1 step 400/1486 loss 20.1560
+  ep1 step 600/1486 loss 17.7253
+  ep1 step 800/1486 loss 15.5924
+  ep1 step 1000/1486 loss 14.6398
+  ep1 step 1200/1486 loss 12.9097
+  ep1 step 1400/1486 loss 12.6195
+{'epoch': 1, 'loss': 16.5588, 'time_s': 265.1993, 'lr': np.float64(0.0992), 'auc_cosine': 0.8531, 'auc_euclidean': 0.866, 'auc_euclidean_l2norm': 0.8531, 'val_acc': 0.141}
+  ep2 step 0/1486 loss 12.1181
+  ep2 step 200/1486 loss 12.1927
+  ep2 step 400/1486 loss 12.0244
+  ep2 step 600/1486 loss 11.4655
+  ep2 step 800/1486 loss 11.2865
+  ep2 step 1000/1486 loss 11.6259
+  ep2 step 1200/1486 loss 11.0923
+  ep2 step 1400/1486 loss 11.0736
+{'epoch': 2, 'loss': 11.5439, 'time_s': 261.8869, 'lr': np.float64(0.0951), 'auc_cosine': 0.8621, 'auc_euclidean': 0.8517, 'auc_euclidean_l2norm': 0.8621, 'val_acc': 0.105}
+  ep3 step 0/1486 loss 11.3295
+  ep3 step 200/1486 loss 11.0704
+  ep3 step 400/1486 loss 11.1532
+  ep3 step 600/1486 loss 11.0199
+  ep3 step 800/1486 loss 10.8908
+  ep3 step 1000/1486 loss 11.1283
+  ep3 step 1200/1486 loss 10.9574
+  ep3 step 1400/1486 loss 11.2498
+{'epoch': 3, 'loss': 11.0647, 'time_s': 259.9913, 'lr': np.float64(0.0877), 'auc_cosine': 0.854, 'auc_euclidean': 0.8385, 'auc_euclidean_l2norm': 0.854, 'val_acc': 0.0771}
+  ep4 step 0/1486 loss 11.1775
+  ep4 step 200/1486 loss 10.9234
+  ep4 step 400/1486 loss 11.0052
+  ep4 step 600/1486 loss 11.0267
+  ep4 step 800/1486 loss 11.2673
+  ep4 step 1000/1486 loss 10.8559
+  ep4 step 1200/1486 loss 10.9251
+  ep4 step 1400/1486 loss 11.0770
+{'epoch': 4, 'loss': 10.9659, 'time_s': 258.5821, 'lr': np.float64(0.0776), 'auc_cosine': 0.8686, 'auc_euclidean': 0.8515, 'auc_euclidean_l2norm': 0.8686, 'val_acc': 0.0879}
+  ep5 step 0/1486 loss 10.9795
+  ep5 step 200/1486 loss 10.9339
+  ep5 step 400/1486 loss 10.9058
+  ep5 step 600/1486 loss 10.8484
+  ep5 step 800/1486 loss 10.9577
+  ep5 step 1000/1486 loss 10.9579
+  ep5 step 1200/1486 loss 10.6356
+  ep5 step 1400/1486 loss 10.8296
+{'epoch': 5, 'loss': 10.8412, 'time_s': 261.8137, 'lr': np.float64(0.0655), 'auc_cosine': 0.8594, 'auc_euclidean': 0.8541, 'auc_euclidean_l2norm': 0.8594, 'val_acc': 0.0889}
+  ep6 step 0/1486 loss 10.6706
+  ep6 step 200/1486 loss 10.7051
+  ep6 step 400/1486 loss 10.6132
+  ep6 step 600/1486 loss 10.6909
+  ep6 step 800/1486 loss 10.7018
+  ep6 step 1000/1486 loss 10.6908
+  ep6 step 1200/1486 loss 10.6335
+  ep6 step 1400/1486 loss 10.5402
+{'epoch': 6, 'loss': 10.6763, 'time_s': 261.3273, 'lr': np.float64(0.0523), 'auc_cosine': 0.8609, 'auc_euclidean': 0.8535, 'auc_euclidean_l2norm': 0.8609, 'val_acc': 0.1111}
+  ep7 step 0/1486 loss 10.3037
+  ep7 step 200/1486 loss 10.6517
+  ep7 step 400/1486 loss 10.3439
+  ep7 step 600/1486 loss 10.3798
+  ep7 step 800/1486 loss 10.3011
+  ep7 step 1000/1486 loss 10.4747
+  ep7 step 1200/1486 loss 10.3577
+  ep7 step 1400/1486 loss 10.1362
+{'epoch': 7, 'loss': 10.4719, 'time_s': 261.6055, 'lr': np.float64(0.0389), 'auc_cosine': 0.8691, 'auc_euclidean': 0.8472, 'auc_euclidean_l2norm': 0.8691, 'val_acc': 0.1467}
+  ep8 step 0/1486 loss 10.3013
+  ep8 step 200/1486 loss 10.3910
+  ep8 step 400/1486 loss 10.3218
+  ep8 step 600/1486 loss 10.2762
+  ep8 step 800/1486 loss 10.1921
+  ep8 step 1000/1486 loss 10.0391
+  ep8 step 1200/1486 loss 10.4781
+  ep8 step 1400/1486 loss 9.9159
+{'epoch': 8, 'loss': 10.2178, 'time_s': 258.6757, 'lr': np.float64(0.0263), 'auc_cosine': 0.8776, 'auc_euclidean': 0.8642, 'auc_euclidean_l2norm': 0.8776, 'val_acc': 0.18}
+  ep9 step 0/1486 loss 10.0479
+  ep9 step 200/1486 loss 9.9401
+  ep9 step 400/1486 loss 10.1449
+  ep9 step 600/1486 loss 10.1813
+  ep9 step 800/1486 loss 9.9420
+  ep9 step 1000/1486 loss 9.8858
+  ep9 step 1200/1486 loss 9.7426
+  ep9 step 1400/1486 loss 9.8103
+{'epoch': 9, 'loss': 9.9006, 'time_s': 257.2329, 'lr': np.float64(0.0155), 'auc_cosine': 0.8694, 'auc_euclidean': 0.8729, 'auc_euclidean_l2norm': 0.8694, 'val_acc': 0.2115}
+  ep10 step 0/1486 loss 9.7191
+  ep10 step 200/1486 loss 9.7415
+  ep10 step 400/1486 loss 9.7036
+  ep10 step 600/1486 loss 9.3419
+  ep10 step 800/1486 loss 9.6030
+  ep10 step 1000/1486 loss 9.1607
+  ep10 step 1200/1486 loss 9.4031
+  ep10 step 1400/1486 loss 9.6067
+{'epoch': 10, 'loss': 9.5169, 'time_s': 258.0152, 'lr': np.float64(0.0071), 'auc_cosine': 0.8663, 'auc_euclidean': 0.858, 'auc_euclidean_l2norm': 0.8663, 'val_acc': 0.277}
+  ep11 step 0/1486 loss 8.8884
+  ep11 step 200/1486 loss 9.1672
+  ep11 step 400/1486 loss 9.3757
+  ep11 step 600/1486 loss 9.2353
+  ep11 step 800/1486 loss 8.9922
+  ep11 step 1000/1486 loss 8.8157
+  ep11 step 1200/1486 loss 8.9469
+  ep11 step 1400/1486 loss 8.8785
+{'epoch': 11, 'loss': 9.0841, 'time_s': 257.2206, 'lr': np.float64(0.0018), 'auc_cosine': 0.8713, 'auc_euclidean': 0.8662, 'auc_euclidean_l2norm': 0.8713, 'val_acc': 0.323}
+  ep12 step 0/1486 loss 8.8759
+  ep12 step 200/1486 loss 8.8823
+  ep12 step 400/1486 loss 8.8818
+  ep12 step 600/1486 loss 8.8142
+  ep12 step 800/1486 loss 8.8589
+  ep12 step 1000/1486 loss 8.7001
+  ep12 step 1200/1486 loss 9.0497
+  ep12 step 1400/1486 loss 8.8213
+{'epoch': 12, 'loss': 8.7888, 'time_s': 221.12, 'lr': np.float64(0.0), 'auc_cosine': 0.8725, 'auc_euclidean': 0.866, 'auc_euclidean_l2norm': 0.8725, 'val_acc': 0.3309}
+FINAL {'loss': 'arcface', 'args': {'loss': 'arcface', 'epochs': 12, 'bs': 256, 'lr': 0.1, 'wd': 0.0005, 'emb': 256, 'margin': 0.3, 'P': 64, 'K': 4, 'max_classes': 0}, 'best_epoch': 8, 'auc': {'cosine': 0.8775638408514351, 'euclidean': 0.8642166575910933, 'euclidean_l2norm': 0.8775638408514349}, 'train_minutes': 51.87421673933665, 'val_acc': 0.18, 'test_acc': 0.17}

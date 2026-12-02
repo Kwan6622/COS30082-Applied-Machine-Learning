@@ -1,0 +1,16 @@
+{'torch': '2.11.0+cu128', 'cuda': True, 'gpu': 'NVIDIA GeForce RTX 5060 Laptop GPU', 'cpus': 20} {'task': 'liveness', 'epochs': 10, 'bs': 128, 'lr': 0.02, 'wd': 0.0005}
+spoof_train: skipped 116 rows without a valid image
+spoof_val: skipped 31 rows without a valid image
+spoof_test: skipped 48 rows without a valid image
+liveness: train (15833, 112, 112, 3) val (5285, 112, 112, 3) test (5268, 112, 112, 3) classes ['spoof', 'real'] (load 9s)
+{'epoch': 1, 'loss': 0.4309, 'val_acc': 0.9726, 'time_s': 52.8132, 'val_auc': 0.9971}
+{'epoch': 2, 'loss': 0.3137, 'val_acc': 0.9536, 'time_s': 49.0417, 'val_auc': 0.9973}
+{'epoch': 3, 'loss': 0.3157, 'val_acc': 0.9773, 'time_s': 48.3466, 'val_auc': 0.9966}
+{'epoch': 4, 'loss': 0.2778, 'val_acc': 0.9531, 'time_s': 48.8417, 'val_auc': 0.992}
+{'epoch': 5, 'loss': 0.2576, 'val_acc': 0.9739, 'time_s': 47.8181, 'val_auc': 0.9993}
+{'epoch': 6, 'loss': 0.2498, 'val_acc': 0.983, 'time_s': 48.9069, 'val_auc': 0.9996}
+{'epoch': 7, 'loss': 0.242, 'val_acc': 0.9909, 'time_s': 48.4804, 'val_auc': 0.9988}
+{'epoch': 8, 'loss': 0.2371, 'val_acc': 0.9928, 'time_s': 49.1341, 'val_auc': 0.9997}
+{'epoch': 9, 'loss': 0.2345, 'val_acc': 0.9915, 'time_s': 49.1486, 'val_auc': 0.9998}
+{'epoch': 10, 'loss': 0.2346, 'val_acc': 0.9888, 'time_s': 49.7868, 'val_auc': 0.9998}
+FINAL {'task': 'liveness', 'args': {'task': 'liveness', 'epochs': 10, 'bs': 128, 'lr': 0.02, 'wd': 0.0005}, 'epochs': 10, 'classes': ['spoof', 'real'], 'n_train': 15833, 'n_val': 5285, 'n_test': 5268, 'test_acc': 0.9910782080485953, 'confusion': [[3480, 39], [8, 1741]], 'train_minutes': 8.523018666108449, 'test_auc': 0.9998082775672893, 'APCER': 0.011082693947144074, 'BPCER': 0.004574042309891366, 'ACER': 0.00782836812851772}
