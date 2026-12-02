@@ -12,6 +12,7 @@ __pycache__/
 
 # ---------- Datasets, image caches, gallery & attendance log (12 GB; face photos = personal data) ----------
 data/
+logs/
 
 # ---------- Model weights (~45 MB each): share via OneDrive/Drive instead ----------
 models/*.pt
