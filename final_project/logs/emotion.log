@@ -1,0 +1,33 @@
+{'torch': '2.11.0+cu128', 'cuda': True, 'gpu': 'NVIDIA GeForce RTX 5060 Laptop GPU', 'cpus': 20} {'task': 'emotion', 'epochs': 30, 'bs': 128, 'lr': 0.02, 'wd': 0.0005}
+emotion: train (28709, 64, 64, 3) val (3589, 64, 64, 3) test (3589, 64, 64, 3) classes ['angry', 'disgust', 'fear', 'happy', 'neutral', 'sad', 'surprise'] (load 23s)
+{'epoch': 1, 'loss': 1.7957, 'val_acc': 0.5077, 'time_s': 31.2049}
+{'epoch': 2, 'loss': 1.5441, 'val_acc': 0.5991, 'time_s': 26.9404}
+{'epoch': 3, 'loss': 1.4272, 'val_acc': 0.6269, 'time_s': 26.5628}
+{'epoch': 4, 'loss': 1.3632, 'val_acc': 0.6445, 'time_s': 26.8457}
+{'epoch': 5, 'loss': 1.3209, 'val_acc': 0.6199, 'time_s': 27.1591}
+{'epoch': 6, 'loss': 1.2924, 'val_acc': 0.6436, 'time_s': 27.1925}
+{'epoch': 7, 'loss': 1.2676, 'val_acc': 0.6545, 'time_s': 27.1619}
+{'epoch': 8, 'loss': 1.2384, 'val_acc': 0.6425, 'time_s': 27.0052}
+{'epoch': 9, 'loss': 1.2146, 'val_acc': 0.6525, 'time_s': 25.2696}
+{'epoch': 10, 'loss': 1.1901, 'val_acc': 0.6537, 'time_s': 26.6838}
+{'epoch': 11, 'loss': 1.176, 'val_acc': 0.6804, 'time_s': 23.6856}
+{'epoch': 12, 'loss': 1.1565, 'val_acc': 0.6707, 'time_s': 23.3245}
+{'epoch': 13, 'loss': 1.1335, 'val_acc': 0.6779, 'time_s': 25.9645}
+{'epoch': 14, 'loss': 1.1053, 'val_acc': 0.6787, 'time_s': 27.3914}
+{'epoch': 15, 'loss': 1.0845, 'val_acc': 0.6865, 'time_s': 26.8452}
+{'epoch': 16, 'loss': 1.0625, 'val_acc': 0.6865, 'time_s': 26.5881}
+{'epoch': 17, 'loss': 1.0326, 'val_acc': 0.6991, 'time_s': 27.1893}
+{'epoch': 18, 'loss': 1.0127, 'val_acc': 0.6924, 'time_s': 27.2654}
+{'epoch': 19, 'loss': 0.9845, 'val_acc': 0.6907, 'time_s': 27.3215}
+{'epoch': 20, 'loss': 0.9586, 'val_acc': 0.7002, 'time_s': 26.805}
+{'epoch': 21, 'loss': 0.9378, 'val_acc': 0.706, 'time_s': 26.2225}
+{'epoch': 22, 'loss': 0.9127, 'val_acc': 0.703, 'time_s': 23.7871}
+{'epoch': 23, 'loss': 0.8881, 'val_acc': 0.706, 'time_s': 23.4145}
+{'epoch': 24, 'loss': 0.8642, 'val_acc': 0.7066, 'time_s': 23.4254}
+{'epoch': 25, 'loss': 0.8509, 'val_acc': 0.7125, 'time_s': 23.472}
+{'epoch': 26, 'loss': 0.833, 'val_acc': 0.7069, 'time_s': 23.4332}
+{'epoch': 27, 'loss': 0.8238, 'val_acc': 0.7052, 'time_s': 23.4074}
+{'epoch': 28, 'loss': 0.8127, 'val_acc': 0.708, 'time_s': 23.4712}
+{'epoch': 29, 'loss': 0.8118, 'val_acc': 0.7105, 'time_s': 23.4575}
+{'epoch': 30, 'loss': 0.8072, 'val_acc': 0.7097, 'time_s': 23.3162}
+FINAL {'task': 'emotion', 'args': {'task': 'emotion', 'epochs': 30, 'bs': 128, 'lr': 0.02, 'wd': 0.0005}, 'epochs': 30, 'classes': ['angry', 'disgust', 'fear', 'happy', 'neutral', 'sad', 'surprise'], 'test_acc': 0.7205349679576484, 'confusion': [[314, 7, 43, 11, 47, 64, 5], [8, 41, 2, 1, 1, 1, 1], [50, 0, 292, 8, 51, 99, 28], [16, 1, 11, 779, 33, 20, 19], [23, 2, 26, 17, 462, 89, 7], [53, 3, 57, 17, 108, 351, 5], [12, 1, 29, 18, 3, 6, 347]], 'train_minutes': 13.302617212136587}

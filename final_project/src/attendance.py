@@ -91,6 +91,29 @@ class AttendanceLog:
             csv.writer(f).writerow([now.strftime("%Y-%m-%d"), now.strftime("%H:%M:%S"), name,
                                     emotion, f"{live:.3f}", f"{sim:.3f}", challenge])
 
+    def _write(self, rows):
+        with open(self.path, "w", newline="", encoding="utf-8-sig") as f:
+            w = csv.DictWriter(f, fieldnames=self.FIELDS, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(rows)
+
+    def delete(self, keys):
+        """Delete records identified by (date, time, name) keys (demo / admin correction).
+        Returns how many rows were removed."""
+        keys = {tuple(k) for k in keys}
+        rows = self.rows()
+        keep = [r for r in rows if (r["date"], r["time"], r["name"]) not in keys]
+        self._write(keep)
+        return len(rows) - len(keep)
+
+    def clear_today(self, name=None):
+        """Delete today's records (all of them, or only one person's) so they can check in again."""
+        d = datetime.now().strftime("%Y-%m-%d")
+        rows = self.rows()
+        keep = [r for r in rows if not (r["date"] == d and (name is None or r["name"] == name))]
+        self._write(keep)
+        return len(rows) - len(keep)
+
     def mood_summary(self):
         return Counter(r["emotion"] for r in self.today())
 

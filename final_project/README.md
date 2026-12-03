@@ -67,6 +67,9 @@ py -3.10 -m venv .venv
   phone replay cannot do. Each check-in stores the emotion; the panel summarises the
   team's mood for the day. Records are saved to `data/gallery/attendance_log.csv`.
 * Sliders adjust the face-match and liveness thresholds live.
+* **Demo reset:** under *Today's attendance*, **Delete selected record** (or the `Delete` key)
+  removes the selected check-in(s) and **Reset today's log** removes all of today's check-ins,
+  so the same person can check in again during a demo. Both ask for confirmation.
 
 If the liveness model is too strict for your webcam, capture some of your own data and
 retrain: `python src\collect_liveness.py real`, `python src\collect_liveness.py spoof`,

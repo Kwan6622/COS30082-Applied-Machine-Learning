@@ -1,0 +1,111 @@
+{'torch': '2.11.0+cu128', 'cuda': True, 'gpu': 'NVIDIA GeForce RTX 5060 Laptop GPU', 'cpus': 20} {'loss': 'ce', 'epochs': 12, 'bs': 256, 'lr': 0.1, 'wd': 0.0005, 'emb': 256, 'margin': 0.3, 'P': 64, 'K': 4, 'max_classes': 0}
+train (380638, 64, 64, 3) ids=4000 val (8000, 64, 64, 3) test (8000, 64, 64, 3) pairs=8805 (load 39s)
+  ep1 step 0/1486 loss 8.4592
+  ep1 step 200/1486 loss 7.7703
+  ep1 step 400/1486 loss 6.8397
+  ep1 step 600/1486 loss 6.0520
+  ep1 step 800/1486 loss 5.6604
+  ep1 step 1000/1486 loss 5.5979
+  ep1 step 1200/1486 loss 5.1386
+  ep1 step 1400/1486 loss 5.0528
+{'epoch': 1, 'loss': 6.1246, 'time_s': 271.2563, 'lr': np.float64(0.0992), 'auc_cosine': 0.858, 'auc_euclidean': 0.8384, 'auc_euclidean_l2norm': 0.858, 'val_acc': 0.1492}
+  ep2 step 0/1486 loss 4.6977
+  ep2 step 200/1486 loss 4.6699
+  ep2 step 400/1486 loss 4.5487
+  ep2 step 600/1486 loss 4.4827
+  ep2 step 800/1486 loss 4.4209
+  ep2 step 1000/1486 loss 4.4856
+  ep2 step 1200/1486 loss 4.2281
+  ep2 step 1400/1486 loss 4.0261
+{'epoch': 2, 'loss': 4.4286, 'time_s': 301.4505, 'lr': np.float64(0.0951), 'auc_cosine': 0.79, 'auc_euclidean': 0.8428, 'auc_euclidean_l2norm': 0.79, 'val_acc': 0.2323}
+  ep3 step 0/1486 loss 4.2857
+  ep3 step 200/1486 loss 3.9142
+  ep3 step 400/1486 loss 3.8894
+  ep3 step 600/1486 loss 4.0097
+  ep3 step 800/1486 loss 3.6416
+  ep3 step 1000/1486 loss 3.8611
+  ep3 step 1200/1486 loss 3.5460
+  ep3 step 1400/1486 loss 3.9182
+{'epoch': 3, 'loss': 3.9191, 'time_s': 246.0394, 'lr': np.float64(0.0877), 'auc_cosine': 0.8965, 'auc_euclidean': 0.8854, 'auc_euclidean_l2norm': 0.8965, 'val_acc': 0.3384}
+  ep4 step 0/1486 loss 3.5350
+  ep4 step 200/1486 loss 3.4445
+  ep4 step 400/1486 loss 3.6379
+  ep4 step 600/1486 loss 3.5993
+  ep4 step 800/1486 loss 3.7843
+  ep4 step 1000/1486 loss 3.5414
+  ep4 step 1200/1486 loss 3.6240
+  ep4 step 1400/1486 loss 3.4711
+{'epoch': 4, 'loss': 3.6257, 'time_s': 252.9275, 'lr': np.float64(0.0776), 'auc_cosine': 0.8811, 'auc_euclidean': 0.8996, 'auc_euclidean_l2norm': 0.8811, 'val_acc': 0.4108}
+  ep5 step 0/1486 loss 3.4164
+  ep5 step 200/1486 loss 3.4185
+  ep5 step 400/1486 loss 3.3178
+  ep5 step 600/1486 loss 3.5028
+  ep5 step 800/1486 loss 3.3845
+  ep5 step 1000/1486 loss 3.4571
+  ep5 step 1200/1486 loss 3.2366
+  ep5 step 1400/1486 loss 3.3648
+{'epoch': 5, 'loss': 3.3897, 'time_s': 304.0686, 'lr': np.float64(0.0655), 'auc_cosine': 0.8898, 'auc_euclidean': 0.9012, 'auc_euclidean_l2norm': 0.8898, 'val_acc': 0.4688}
+  ep6 step 0/1486 loss 3.1227
+  ep6 step 200/1486 loss 3.1798
+  ep6 step 400/1486 loss 3.1934
+  ep6 step 600/1486 loss 3.2516
+  ep6 step 800/1486 loss 3.0904
+  ep6 step 1000/1486 loss 3.0780
+  ep6 step 1200/1486 loss 3.0573
+  ep6 step 1400/1486 loss 2.9359
+{'epoch': 6, 'loss': 3.1699, 'time_s': 131.2469, 'lr': np.float64(0.0523), 'auc_cosine': 0.9025, 'auc_euclidean': 0.9004, 'auc_euclidean_l2norm': 0.9025, 'val_acc': 0.5192}
+  ep7 step 0/1486 loss 2.9289
+  ep7 step 200/1486 loss 2.8711
+  ep7 step 400/1486 loss 3.0710
+  ep7 step 600/1486 loss 3.0490
+  ep7 step 800/1486 loss 2.8314
+  ep7 step 1000/1486 loss 3.1316
+  ep7 step 1200/1486 loss 2.8081
+  ep7 step 1400/1486 loss 2.8822
+{'epoch': 7, 'loss': 2.9525, 'time_s': 171.6937, 'lr': np.float64(0.0389), 'auc_cosine': 0.9116, 'auc_euclidean': 0.9194, 'auc_euclidean_l2norm': 0.9116, 'val_acc': 0.6071}
+  ep8 step 0/1486 loss 2.8003
+  ep8 step 200/1486 loss 2.6672
+  ep8 step 400/1486 loss 2.8199
+  ep8 step 600/1486 loss 2.9402
+  ep8 step 800/1486 loss 2.7381
+  ep8 step 1000/1486 loss 2.7229
+  ep8 step 1200/1486 loss 2.7370
+  ep8 step 1400/1486 loss 2.6491
+{'epoch': 8, 'loss': 2.7296, 'time_s': 121.3278, 'lr': np.float64(0.0263), 'auc_cosine': 0.9257, 'auc_euclidean': 0.9135, 'auc_euclidean_l2norm': 0.9257, 'val_acc': 0.6371}
+  ep9 step 0/1486 loss 2.4499
+  ep9 step 200/1486 loss 2.3681
+  ep9 step 400/1486 loss 2.6093
+  ep9 step 600/1486 loss 2.5771
+  ep9 step 800/1486 loss 2.4816
+  ep9 step 1000/1486 loss 2.5931
+  ep9 step 1200/1486 loss 2.4125
+  ep9 step 1400/1486 loss 2.4527
+{'epoch': 9, 'loss': 2.5064, 'time_s': 118.8143, 'lr': np.float64(0.0155), 'auc_cosine': 0.9263, 'auc_euclidean': 0.9091, 'auc_euclidean_l2norm': 0.9263, 'val_acc': 0.707}
+  ep10 step 0/1486 loss 2.3060
+  ep10 step 200/1486 loss 2.2995
+  ep10 step 400/1486 loss 2.2782
+  ep10 step 600/1486 loss 2.2084
+  ep10 step 800/1486 loss 2.2532
+  ep10 step 1000/1486 loss 2.3101
+  ep10 step 1200/1486 loss 2.3287
+  ep10 step 1400/1486 loss 2.2522
+{'epoch': 10, 'loss': 2.291, 'time_s': 121.034, 'lr': np.float64(0.0071), 'auc_cosine': 0.9363, 'auc_euclidean': 0.9011, 'auc_euclidean_l2norm': 0.9363, 'val_acc': 0.7675}
+  ep11 step 0/1486 loss 2.1324
+  ep11 step 200/1486 loss 2.2646
+  ep11 step 400/1486 loss 2.1261
+  ep11 step 600/1486 loss 2.2080
+  ep11 step 800/1486 loss 2.0938
+  ep11 step 1000/1486 loss 2.0351
+  ep11 step 1200/1486 loss 2.1075
+  ep11 step 1400/1486 loss 2.0632
+{'epoch': 11, 'loss': 2.1151, 'time_s': 123.1939, 'lr': np.float64(0.0018), 'auc_cosine': 0.9458, 'auc_euclidean': 0.9068, 'auc_euclidean_l2norm': 0.9458, 'val_acc': 0.793}
+  ep12 step 0/1486 loss 2.0745
+  ep12 step 200/1486 loss 2.0472
+  ep12 step 400/1486 loss 1.9926
+  ep12 step 600/1486 loss 2.0162
+  ep12 step 800/1486 loss 2.0835
+  ep12 step 1000/1486 loss 1.9790
+  ep12 step 1200/1486 loss 2.0420
+  ep12 step 1400/1486 loss 2.0306
+{'epoch': 12, 'loss': 2.0178, 'time_s': 121.4221, 'lr': np.float64(0.0), 'auc_cosine': 0.9459, 'auc_euclidean': 0.8941, 'auc_euclidean_l2norm': 0.9459, 'val_acc': 0.8011}
+FINAL {'loss': 'ce', 'args': {'loss': 'ce', 'epochs': 12, 'bs': 256, 'lr': 0.1, 'wd': 0.0005, 'emb': 256, 'margin': 0.3, 'P': 64, 'K': 4, 'max_classes': 0}, 'best_epoch': 12, 'auc': {'cosine': 0.9458904169688273, 'euclidean': 0.894136448448593, 'euclidean_l2norm': 0.9458903653541926}, 'train_minutes': 39.05643103122711, 'val_acc': 0.801125, 'test_acc': 0.8015}

@@ -130,14 +130,23 @@ class App:
             self.tree.heading(c, text=c)
             self.tree.column(c, width=w, anchor="center")
         self.tree.pack(anchor="w")
+        self.tree.bind("<Delete>", lambda _e: self.delete_selected_log())
+        lf = ttk.Frame(bottom)
+        lf.pack(anchor="w", pady=(4, 0))
+        for txt, cmd in (("Delete selected record", self.delete_selected_log),
+                         ("Reset today's log", self.clear_today_log)):
+            tk.Button(lf, text=txt, command=cmd, bg="#c0392b", fg="white", relief="flat",
+                      padx=8, pady=3).pack(side="left", padx=(0, 6))
         self.lbl_mood = ttk.Label(bottom, text="", wraplength=620, justify="left")
         self.lbl_mood.pack(anchor="w", pady=4)
 
     def _refresh_log(self):
         self.tree.delete(*self.tree.get_children())
+        self.tree_keys = {}
         for r in reversed(self.log.today()):
-            self.tree.insert("", "end", values=(r["time"], r["name"], r["emotion"], r["live_score"],
-                                                r["challenge"]))
+            iid = self.tree.insert("", "end", values=(r["time"], r["name"], r["emotion"], r["live_score"],
+                                                      r["challenge"]))
+            self.tree_keys[iid] = (r["date"], r["time"], r["name"])
         mood = self.log.mood_summary()
         n = sum(mood.values())
         if n:
@@ -171,6 +180,33 @@ class App:
             self.gallery.remove(name)
             self.flash(f"Deleted {name}")
             self._refresh_log()
+
+    def _after_log_delete(self, n, what):
+        # forget the current face so a person whose record was removed can check in again at once
+        self.tracker = Tracker()
+        self.challenge.reset()
+        self._refresh_log()
+        self.flash(f"Deleted {n} record(s) {what} - can check in again")
+
+    def delete_selected_log(self):
+        sel = [self.tree_keys[i] for i in self.tree.selection() if i in self.tree_keys]
+        if not sel:
+            messagebox.showinfo("Delete record", "Select one or more rows in TODAY'S ATTENDANCE first.",
+                                parent=self.root)
+            return
+        names = ", ".join(sorted({k[2] for k in sel}))
+        if messagebox.askyesno("Delete record", f"Delete {len(sel)} attendance record(s) of {names}?",
+                               parent=self.root):
+            self._after_log_delete(self.log.delete(sel), f"of {names}")
+
+    def clear_today_log(self):
+        n = len(self.log.today())
+        if not n:
+            messagebox.showinfo("Reset log", "There are no check-ins today.", parent=self.root)
+            return
+        if messagebox.askyesno("Reset log", f"Delete all {n} check-in(s) recorded today?\n"
+                                            "Everyone will be able to check in again.", parent=self.root):
+            self._after_log_delete(self.log.clear_today(), "for today")
 
     # ---------------------------------------------------------------- loop
     def loop(self):
